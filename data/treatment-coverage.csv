@@ -1,0 +1,4 @@
+region,estimate_pct,low95_ui_pct,high95_ui_pct,study_year,denominator,source_url
+High-income locations,27.0,21.7,34.4,2021,People with major depressive disorder,https://pubmed.ncbi.nlm.nih.gov/39572105/
+Worldwide,9.1,7.2,11.6,2021,People with major depressive disorder,https://pubmed.ncbi.nlm.nih.gov/39572105/
+Sub-Saharan Africa,2.0,1.5,2.6,2021,People with major depressive disorder,https://pubmed.ncbi.nlm.nih.gov/39572105/
