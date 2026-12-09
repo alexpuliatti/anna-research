@@ -72,3 +72,11 @@ Rscript scripts/render-figures.R
 The figures were rendered using R 4.6.1, ggplot2 4.0.3 and ragg 1.5.2. Figure 1 uses ±1.96 published standard errors as approximate 95% sampling intervals and breaks the line at the survey redesign. Figure 2 uses the published asymmetric confidence intervals. Figure 3 rounds each Finnish count to the nearest person per 1,000. Figure 4 uses published model uncertainty intervals. The data in the report and the evidence files are public aggregate estimates with links to their provenance.
 
 A separate reader inspected the graphics and reviewed the report. The final presentation labels both comparable US periods, specifies participants' ages at the end of Finnish follow-up, and makes the all-age coverage denominator visible on the chart itself.
+
+## Interactive edition, 9 December 2026
+
+The explorer reads all rows from the three CSV files and incorporates the executive report, five evidence notes, this log and four figures. Its US overview chart uses the 2021–2025 NSDUH series. Each age selection and each trend chart draws from one series identifier. The CSV download includes every original field for the filtered observations.
+
+The design draws on T1 Energy’s titanium surfaces, large typography and green accents. The contour illustration is decorative and was drawn for the explorer. The local style study records the font substitution and estimated design values. [Reference site](https://t1energy.com/) · [Design studio project](https://mouthwash.studio/project/t1-energy/)
+
+To rebuild the offline edition, install Python 3 and Pandoc, then run `python3 scripts/build-site.py` from the repository root. The output is `docs/index.html`.

@@ -2,6 +2,8 @@
 
 **Executive research report · 9 December 2026**
 
+[Download the interactive research explorer](docs/index.html). Open the downloaded HTML file in a browser to filter the data, export observations and read the evidence offline.
+
 Youth depression rose sharply during the 2010s in the United States. Recent data from several countries now point in different directions. In the US, the share of 18–25-year-olds reporting a major depressive episode in the previous year rose from **8.8% in 2005 to 15.2% in 2019**. In a separately comparable survey period it **fell from 19.3% in 2021 to 14.2% in 2025**. Episodes that severely disrupted daily life also declined. The strongest reason to act now is what happens to young people whose illness persists or returns. That makes the near-term priority improving access to care that young people can complete, with a route back after relapse. [SAMHSA 2019][us19] · [SAMHSA 2025, Tables A.36B and A.40B][us25]
 
 ![Four US age groups charted from 2004 or 2005 to 2019 and separately from 2021 to 2025. The younger groups have the clearest rise and subsequent decline.](figures/01-us-trends.png)
