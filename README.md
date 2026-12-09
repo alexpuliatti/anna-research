@@ -44,6 +44,18 @@ The latest US household survey also has substantial selection uncertainty. Its o
 
 Social media, sleep, bullying and pandemic disruption can interact. A US cohort found that increases in an early adolescent's own social media use preceded higher depressive symptoms in subsequent years. UK cohorts found that short sleep and depressive symptoms became more common together. Neither design can isolate every changing exposure. The National Academies concluded that available evidence could not establish a population-level effect of social media on adolescent health. COVID-era models estimated a large 2020 shock, particularly in younger people, but the US and English increases began before COVID and the US series subsequently turned. The defensible answer to “what percentage was caused by X?” remains open. [US longitudinal study][socialmedia] · [UK sleep and symptoms][sleep] · [National Academies review][nas] · [Global pandemic modelling][covid]
 
+### What decades of quantitative mental health research missed
+
+**Mental health was under-researched relative to its burden in some settings. Quantitative psychiatry itself has a long history.** Researchers published a scale for rating depression severity in 1960. By 1990–92, the US National Comorbidity Survey was interviewing a national sample of more than 8,000 people, including people who had never sought treatment. Yet an Australian audit found that mental health received **491 project grants** from the national medical research council in 2000–08. It would have received **about 688** if grants across seven national health priorities had followed each priority’s share of healthy years lost. That benchmark shows the priority mental health received at one funder. It does not establish an ideal budget or which research methods were funded. [Original depression scale][hamilton] · [US survey][ncs] · [Australian funding audit, Box 2][grant-audit]
+
+**The clearest quantitative gap was who got counted.** For the 2013 Global Burden of Disease study, eligible depression surveys represented just **6.2% of the world’s 5–17-year-olds** after accounting for where and whom researchers sampled. Coverage was 34.5% in high-income regions and 3.0% in low- and middle-income regions. Where local observations were missing, planners had to rely on estimates drawn partly from other populations. Without a comparable earlier survey, a country measuring youth depression for the first time also cannot tell whether its rate has risen. [Population coverage audit, Tables 1–2][youth-coverage]
+
+**Even when trials were funded and completed, selective reporting could distort the evidence clinicians saw.** In an audit of 12 antidepressants, **48 of 51 published trials (94%)** appeared positive. The FDA judged **38 of all 74 trials (51%)** positive. Relying on journal results inflated the estimated average treatment effect by **32%**. There was a direct example in adolescents, too. The 2001 report of Study 329 described paroxetine as effective and generally well tolerated. A 2015 reanalysis of the same trial found no advantage over placebo on its prespecified efficacy outcomes and identified an increase in harms, including suicidal thoughts and behaviour, in the paroxetine group. Both examples document a distorted clinical evidence base. Neither can tell us how many patients would have had a better outcome with more complete reporting. [FDA–journal comparison][fda-audit] · [Study 329 publication][study329] · [Independent reanalysis][study329-review]
+
+**Household surveys can now show how many adolescents receive help in countries that lacked national estimates.** In 2021, national household surveys in Kenya, Indonesia and Viet Nam measured adolescent disorders and asked caregivers about access to help. In Kenya, caregivers reported that just **11.9%** of 10–17-year-olds meeting criteria for any of six disorders had received support or counselling in the past year. [National surveys][namhs] · [Service-use analysis][namhs-care]
+
+Wellcome now requires relevant funded studies to collect common symptom measures and report individual item responses, so researchers can compare like with like. Yet only **36% of 144 countries** responding to WHO’s 2024 Atlas reported a national mental health survey in the preceding decade. Comparing generations at the same age can reveal whether depression has become more common. Following the same young people over time reveals who recovers and who experiences another episode. [Wellcome measurement policy][common-measures] · [WHO Atlas, Figure 5][atlas-surveys]
+
 ## 2. Following the same people changes the forecast
 
 **Over the next five years, recovery and recurrence can both be common.** In a US follow-up of adolescents treated for major depressive disorder (MDD), 189 of 196 recovered from the presenting episode. Of those 189, **88 (46.6%)** experienced another episode within the remaining five-year study window. Only 44.6% of the original trial cohort joined the follow-up. Independently, Stockholm records showed recurrence in **796 of 1,727 adolescents (46.1%)** after at least 90 days of register-defined remission. A one-year remission requirement lowered this to 39.8%. These studies support funding a route back into care after discharge. Applying 46% to every positive school screen would overstate what they establish. [US follow-up][tadsfollow] · [Stockholm cohort][stock]
@@ -117,7 +129,7 @@ For an executive choosing where to direct the next increment of effort, the evid
 
 ### Research record
 
-This is a targeted review of national surveys, longitudinal cohorts, comparative trials, regulatory records and funding documents checked on 9 December 2026. Trend estimates come principally from the US, England, France and South Korea. Global coverage is modelled. The future scenarios are conditional judgments. The research log records the search strategy, sources, exclusions, numerical derivations and how to rebuild the figures. [Research log](RESEARCH-LOG.md) · [Trend evidence](evidence/01-trends.md) · [Life-course evidence](evidence/02-life-course.md) · [Treatment evidence](evidence/03-interventions.md) · [Funding and delivery evidence](evidence/04-funding-and-delivery.md)
+This is a targeted review of national surveys, longitudinal cohorts, comparative trials, regulatory records and funding documents checked on 9 December 2026. Trend estimates come principally from the US, England, France and South Korea. Global coverage is modelled. The future scenarios are conditional judgments. The research log records the search strategy, sources, exclusions, numerical derivations and how to rebuild the figures. [Research log](RESEARCH-LOG.md) · [Trend evidence](evidence/01-trends.md) · [Life-course evidence](evidence/02-life-course.md) · [Treatment evidence](evidence/03-interventions.md) · [Funding and delivery evidence](evidence/04-funding-and-delivery.md) · [History of measurement and research gaps](evidence/05-research-gaps.md)
 
 [us19]: https://www.samhsa.gov/data/sites/default/files/reports/rpt29393/2019NSDUHFFRPDFWHTML/2019NSDUHFFR090120.htm
 [us25]: https://www.samhsa.gov/data/sites/default/files/reports/rpt57150/2025-nsduh-annual-national-html/2025-nsduh-annual-national.htm
@@ -188,3 +200,14 @@ This is a targeted review of national surveys, longitudinal cohorts, comparative
 [nicemen]: https://www.nice.org.uk/guidance/ng23/chapter/recommendations
 [shield]: https://pmc.ncbi.nlm.nih.gov/articles/PMC8571659/
 [caremeta]: https://pubmed.ncbi.nlm.nih.gov/38847297/
+[hamilton]: https://doi.org/10.1136/jnnp.23.1.56
+[ncs]: https://doi.org/10.1001/archpsyc.1994.03950010008002
+[grant-audit]: https://www.mja.com.au/journal/2009/191/11/rational-allocation-australias-research-dollars-does-distribution-nhmrc-funding
+[youth-coverage]: https://pmc.ncbi.nlm.nih.gov/articles/PMC6998634/
+[fda-audit]: https://pubmed.ncbi.nlm.nih.gov/18199864/
+[study329]: https://pubmed.ncbi.nlm.nih.gov/11437014/
+[study329-review]: https://pubmed.ncbi.nlm.nih.gov/26376805/
+[namhs]: https://pubmed.ncbi.nlm.nih.gov/38588689/
+[namhs-care]: https://link.springer.com/article/10.1186/s13034-025-00924-2
+[common-measures]: https://wellcome.org/research-funding/guidance/prepare-to-apply/common-measures-mental-health-research
+[atlas-surveys]: https://iris.who.int/bitstream/handle/10665/382452/9789240114487-eng.pdf#page=26
